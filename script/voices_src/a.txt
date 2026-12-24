@@ -1,0 +1,198 @@
+#0101
+00 I really have no luck at all. @3.4 Finding prey like that on the way home from a mission...
+01 Or was the luck on their side?
+02 Yes, Commander Char. But could there be a V Project base at a place like that Side?
+03 There could. They may be developing mobile suits better than our Zaku.
+04 No... on that backwater Side?
+05 They're late.
+06 It's here! Code CC2!
+07 You see? Just as I predicted.
+08 Th-Then the Federation has mobile suits too?
+09 It's safe to say they've succeeded in building them.
+10 A third one! There may be more inside.
+11 We have to hit them now.
+12 Our mission is reconnaissance.
+13 But if those mobile suits get aboard that warship...
+14 Don't be in such a hurry for glory.
+15 Hey, Gene! What are you doing?
+16 Commander Char got promoted by winning battles too!
+17 Gene, you! That's disobeying orders! Stop it, Gene!
+18 Heh. Once I'm a hero, nobody will care.
+19 Heh, the sooner you kill the enemy, the better.
+20 Is this... a Zeon Zaku?
+21 -
+22 D-Damn you, Zaku!
+23 Hm? This is... a Federation mobile suit!
+24 It moves! I'll give it a try!
+25 S-Sergeant Denim! The enemy mobile suit is moving!
+26 Wh-What? I thought they were all just parts...
+27 Wh-What a mobile suit! My rifle barely scratches it!
+28 We're only here to scout! Listen to me, Gene!
+29 What are you saying? If we don't kill it here...!
+30 Ah! I'm out of ammo!
+31 I'll get you! I don't care how thick your armor is!
+#0102
+00 Ah! Here it comes!
+01 -
+02 Heh heh, this mobile suit's scared stiff!
+03 Is that the power of the Federation's mobile suit?
+04 You won't get away! Where's a weapon? A weapon!
+05 Gene! Can you jump to where Slender is waiting?
+06 The auxiliary camera works, so I can see! Jumping!
+07 You won't get away!
+08 -
+09 -
+10 Ngh! How dare you do that to Gene!
+11 Th-They got Sergeant Denim!
+12 N-No...
+13 I never thought the Federation's mobile suit was this strong...
+14 This can't be happening...
+15 Nobody likes to admit to mistakes due to his own youth.
+16 Impossible! It was a direct hit!
+17 So this is battle...
+18 Amuro, in the Gundam: you're too far from White Base. Stay 10 km to our right.
+19 Roger!
+20 The operator and gunners are all amateurs. Please give orders as early as you can.
+21 We've got no choice now but to fight!
+22 All blocks, all guns, prepare to intercept!
+23 Leaving the docking bay.
+24 Bright, the Core Fighter's ready to launch!
+25 Ryu, are you sure about this?
+26 I'm a pilot trainee, you know.
+27 Better than an amateur, but any experience?
+28 I've done the simulator twice.
+29 No better than Amuro, then...
+30 High heat source closing! It's a large missile!
+31 Mirai! Evade!
+#0201
+00 Got it! I'll try!
+01 Hit it!
+02 Two more objects approaching. They look like mobile suits.
+03 Zakus?
+04 But Bright, no Zaku can close in at this speed!
+05 One of them is coming in three times faster than a normal Zaku!
+06 It's Char! The Red Comet!
+07 At Loum, Char alone destroyed five warships! Run!
+08 I'll fight! With the Gundam, even I can...!
+09 Stop, Amuro! You're not ready...
+10 I'll do it!
+11 I won't let you!
+12 He's fast! What maneuverability!
+13 Slender, are you there? Get behind the enemy mobile suit.
+14 Commander, it has a different weapon. I haven't seen that one.
+15 It means nothing if it doesn't hit. Cover me.
+16 -
+17 Slender... In one shot... Destroyed in a single shot...
+18 That mobile suit has a beam gun like a battleship's?
+19 One shot, for a Zaku...
+20 The firepower... It's no contest...
+21 That it could hurt us this badly... Retreat!
+22 To take this much damage... Retreat!
+23 You rely too much on the Gundam's power! Fight more effectively!
+24 Wh-What?
+25 Don't be a baby! You were given the Gundam: you're its pilot. You have a duty to protect this ship.
+26 Now you've said it...
+27 I have to say it. That's how things stand for us now. If you can't, go back to Side 7.
+28 I can't say that I can... but I have no choice. As for you, I...
+29 Go ahead and hate me. Get the Gundam serviced.
+30 Use whoever you need. Amuro, you're in charge of it.
+31 I'll show you that a better mobile suit|doesn't decide a battle.
+#0202
+00 Amateur! You're miles off!
+01 I'm amazed such a worn-out ship is still in service.
+02 The Red Comet, begging for supplies? What happened to you?
+03 Gadem, the enemy's right in front of us. There's no time.
+04 I know. I'm not that easygoing. I'm quick for my age.
+05 Open the hatch! Get those conveyor pipes docked, fast!
+06 Amuro, ready the Gundam on the catapult. You know how?
+07 I think so. I'll try! Checking catapult gear, by the manual!
+08 Gundam, all systems normal! Launching!
+09 Conveyor five is hit! Get us away from the Musai!
+10 Gadem, release the Zakus you brought!
+11 Right, I'll manage something.
+12 Commander Char! The Trojan Horse, the new enemy ship, is attacking!
+13 What? Hold out somehow until I get there!
+14 That pilot's still green...
+15 Is that Federation mobile suit a monster? Even after all that...
+16 Zakus, missiles, food: Char gets it all! The honor of the supply corps is at stake!
+17 Is that it? The mobile suit the Federation made?
+18 Gadem, calm down!
+19 Don't stop me! They got my ship!
+20 This Zaku and I have come through a hundred battles together!
+21 I'll finish this slapdash Federation mobile suit with one blow!
+22 Stop, Gadem! Your Zaku can't take it!
+23 The F-Federation has built a mobile suit that good?
+24 -
+25 If your Musai is pulling back, then so am I.
+26 A supply officer's no use with nobody to supply.
+27 All right, Gadem. Once you're clear, keep on resupplying the Musai.
+28 No Char and no Musai? Then there's no point staying here. We're pulling back too.
+29 Char, you have all the supplies now. I'm going home.
+30 Thank you, Gadem. Be careful. The Trojan Horse is still near.
+31 I know. Worry about yourself, not others. So long, Char.
+#0301
+00 -
+01 Come back, Amuro. We got the supply ship.
+02 But...
+03 You're almost out of weapons too. How do you plan to fight?
+04 Roger!
+05 The Red Comet!
+06 I can't go back like this!
+07 The Papua's gone and Gadem is dead. What is going on? With that mobile suit, and that ship...
+08 Clearly, we lost to the power of the Federation's new weapons.
+09 I can see that. But what does it mean?
+10 Their tactics are crude, and they fight like complete amateurs.
+11 Heh, it was easier than I thought!
+12 Don't get cocky just because it went well!
+13 You hear that, Hayato?
+14 I think he's right. Overconfidence makes you careless.
+15 You're no fun.
+16 Damn you, Char! Let me go out next! I'll avenge my men!
+17 I don't mind, but it'll be hard in your Zaku.
+18 I don't care! I'll bury them if it kills me!
+19 We're fortunate that three new Zakus have arrived.
+20 In 20 minutes we enter the atmosphere.
+21 No one has ever fought a battle at such a moment.
+22 A Zaku can't survive reentry.
+23 But the enemy is off guard. This is our chance to attack.
+24 First target, the Trojan Horse. Second, the enemy mobile suit.
+25 We'll have less than two minutes. I expect the best of you.
+26 I'm coming too, Char! I'll avenge my men!
+27 I know how you feel, Gadem, but don't overdo it. What if you die too?
+28 I don't care!
+29 The careless fool!
+30 Sayla, can you send me a beam rifle?
+31 I can't! Only the Gundam Hammer can be launched now!
+#0302
+00 That'll do!
+01 The relative speed's too high. Can I grab it?
+02 Bright, at this rate the capsule will burn from the inside.
+03 Understood. We'll take it aboard White Base.
+04 Sayla, tell Amuro to draw the enemy off.
+05 I can't. He has his hands full with the others.
+06 Amuro, return to White Base. You're over time.
+07 Roger, Sayla.
+08 Amuro! Come in by the rear hatch! It's too dangerous!
+09 Roger! But I still have Vulcan rounds! I'll get that Zaku!
+10 V-Vulcan guns, in a place like that!
+11 No! No! Please help me!
+12 Char... It looks like this is as far as I go...
+13 The rest is up to you!
+14 I'm falling so fast... Isn't there some way to survive reentry?
+15 There is! There's a way! Cooling shift on! Heat film!
+16 Amazing! The armor's cooling down! I can make it through!
+17 Damn! It's too dangerous to fight on! I must get back to the capsule...
+18 This is for my men!
+19 My men... I'm sorry... I couldn't avenge you...
+20 Gadem!
+21 -
+22 Commander Char! We're under fire and are leaving the area.
+23 Understood, Dren.
+24 Commander Char, we're returning to base.
+25 It's getting dangerous... Back to the capsule?
+26 Commander Char, please return to the capsule.
+27 Very well.
+28 Why must I die here...
+29 Aah! I'm burning up!
+30 Entering the atmosphere.
+31 Hey, Char. This isn't like you, having trouble with one Federation ship.

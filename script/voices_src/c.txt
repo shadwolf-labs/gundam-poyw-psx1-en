@@ -1,0 +1,1102 @@
+#2004
+00 It's too one-sided! I didn't want to leave White Base! At least hear my side!
+01 I can't do that!
+02 Amuro, why do you think I came to get you?
+03 You can't fight without me, right?
+04 Don't flatter yourself! All we needed back was the Gundam!
+05 Think that over long and hard. Eh? Amuro.
+06 Ryu! Kai! If we talk, you'll understand! Even you, Sayla!
+07 I have things to say too!
+08 Impossible... Amuro...
+09 I'm the best... I'm the best there is with the Gundam!
+10 I'm the best!
+11 I want to beat that man.
+12 If that boy gets in my way, please protect me, dear.
+13 However thick its armor, the Gundam can't take it at this range.
+14 M-Miss Hamon?
+15 I really did like you, boy.
+16 That's it! It's a hovercraft, so if I destroy one engine...
+17 The enemy! Strength unknown!
+18 Start the engines! Lift off!
+19 Engines one, two and three have no power at all!
+20 Never mind! Mirai, take off!
+21 Roger! Sayla, can the Gundam launch?
+22 Yes, it should be fine. Gundam, can you launch?
+23 The mechanics are all down, so I'm not docked with the Gundam. I'll go in the Core Fighter!
+24 Roger, Amuro. White Base might take off, so be careful.
+25 I'll be fine!
+26 Bright, it's no good. We're not getting any lift!
+27 What? No choice! Abort takeoff! We'll fight them on the ground!
+28 Job John, can't you go any faster?
+29 It's not running well. We never got it serviced properly.
+30 No good...
+31 The shaft's broken. The engine's running, but... What do we do, Hayato?
+#2005
+00 What do we do? We can't give proper cover from here!
+01 Amuro! Gundam parts are ready to launch!
+02 Understood!
+03 Launching Gundam B parts!
+04 Omur! Hurry and launch the A parts!
+05 Roger! Launching A parts!
+06 Perfect! Die, Trojan Horse!
+07 Tch! One Zaku thinks it can take White Base? What nerve.
+08 I-It's not just the Zaku?
+09 I'm different! I'm not the man I was! I won't back down! I won't!
+10 I could shoot it, but I'd hit White Base too. Do I have to fight it hand to hand?
+11 Hm? Wait! Is it going to ram us?
+12 Then it must be packed with explosives!
+13 N-No good!
+14 You won't let us ram? You cheeky brat!
+15 Tachi! Bring the Gundam down from behind!
+16 L-Lady Hamon!
+17 Lieutenant Ral! I'm sorry!
+18 Lord Ral! Forgive me! I couldn't avenge you!
+19 Lieutenant Ral!
+20 Lieutenant Ral! I'm coming to join you!
+21 Don't shoot it! It's probably full of explosives!
+22 Th-There are still more of them?
+23 Heh heh heh! The Trojan Horse can't move freely, just as I thought.
+24 I'll show you how tough the Ramba Ral team is!
+25 A C-Core Fighter... Who was in it?
+26 I-I as good as killed him. If I hadn't traded places, Ryu would be...
+27 T-Trade with me, you idiot! Use what you have for the moment you're in!
+28 We can still use the Core Fighter! Move it, Hayato!
+29 I-I never should have let Ryu launch.
+30 We can't waste any strength. I'm launching!
+31 I may have worried him too much over Amuro.
+#2006
+00 No, I wouldn't say that. Right, Mirai? He was starting to change.
+01 -
+02 -
+03 Never mind that. Let Amuro out of the brig. I'll take responsibility!
+04 Ryu... Ryu...
+05 Bright said it himself.
+06 He was scared of you. He called you a wild tiger. Funny, huh?
+07 I killed him... I... I did it...
+08 No! Stop it, Job John!
+09 It was me too! Maybe Hayato too! All of us... All of us did it!
+10 Amuro's right. We... Because we were so green...
+11 we killed Ryu... and so many others...
+12 Forgive us, Ryu... Please forgive us, Ryu!
+13 What are we supposed to do now? Tell us!
+14 You can't tell us anymore...
+15 Bright, that's enough. We have to beat Zeon. Until the war ends...
+16 That's right. It's the only way!
+17 What happened?
+18 They got us.
+19 Direction unknown, but they hit our Minovsky vents and ECM launchers.
+20 We can't hide from them at all now. But the radar's fine. Why leave that alone?
+21 Operator, sound the alarm. Put everyone on second alert.
+22 Yes.
+23 Here they come! A formation of Dopps! Lots of them!
+24 Amuro, cover White Base!
+25 Roger!
+26 Watch out, Hayato! They've got a net on the ground too!
+27 No one told us Zeon had such a large force in this area!
+28 We have to face the facts.
+29 You're right. Marker, is there no way out?
+30 It's thinner to the northwest.
+31 Can't they go out once more?
+#2007
+00 I doubt it, but... Amuro, can you launch right away?
+01 How long do you think rearming and refueling take? Please judge the situation better.
+02 Amuro, that's uncalled for. We give orders with the whole picture in mind.
+03 Shut down main engine two! It's going to explode!
+04 Main engine one: pressure's rising in nozzle three! Stop it, quick!
+05 That mega particle cannon!
+06 They're coming again! Speed Mach 5! Altitude 12,000! About fifteen!
+07 N-No use! There are too many!
+08 Gundam, launching!
+09 The plan to lure the Trojan Horse is going well.
+10 They don't even know why we left them their radar.
+11 Because they have radar, they judge for themselves and fly right into our net.
+12 Brilliant, Captain.
+13 I suppose so.
+14 Good. Now, go in a little deeper.
+15 Hmph. That will do. We're retreating.
+16 Yes, sir. Understood.
+17 What do we do now?
+18 We'll have to ask General Revil for help. If he'll come...
+19 How's the battle?
+20 We got through somehow, but will we make it by Odessa Day?
+21 Odessa Day... That's the European counteroffensive, right?
+22 Sayla, send a coded message to General Revil of the Federation Forces.
+23 We drove off the enemy, but weapons, ammo and food are running out.
+24 And White Base's engines aren't well.
+25 We have to ask General Revil for supplies. Will they come?
+26 Well? Can you make do with other parts?
+27 No. I've tried everything, but it's impossible.
+28 I see. If the enemy attacks now...
+29 Supplies are coming, right?
+30 Yes, I've asked General Revil.
+31 Formation picked up at eleven o'clock.
+#2008
+00 Just when we were almost there... Is it Zeon?
+01 Yes!
+02 It's odd. Hardly anyone could know about our movements.
+03 All planes, prepare for air combat. Send an SOS to General Revil, just in case.
+04 Yes!
+05 We've picked up an SOS from the Medea transport team, 180 km northwest.
+06 Sayla, let's help the Medeas.
+07 Roger. Amuro, Kai, Hayato, please launch. You're to rescue Matilda's team.
+08 Matilda...
+09 Lieutenant Matilda! Number five!
+10 Never mind! Fly lower!
+11 I won't let you have Matilda or the supplies!
+12 Go down! Go down! Go down!
+13 One Gouf! Who's next?
+14 Amuro! You're changing to the Gundam, out here?
+15 I have to. The Core Fighter can't beat a Gouf.
+16 T-Turn into a mobile suit?
+17 Number four is carrying the Gundam's power-up parts. Land the formation!
+18 Amuro! Hurry up and beat those Goufs!
+19 Or they'll get not just the Medeas, but Matilda too!
+20 Not that I couldn't beat them myself...
+21 Gunperry pilots, switch to the G-Fighter!
+22 Y-Yes, ma'am!
+23 Amuro! These are the power-up parts Matilda brought! We can put the Gundam on it!
+24 It's splitting in two!
+25 In two? What's that? Is a mobile suit coming out?
+26 That's right! We shoot this down before the Medeas!
+27 Now! Get the fighter!
+28 This one's slow, you see.
+29 -
+30 That's twice now you've saved me. Amuro, Hayato.
+31 -
+#2009
+00 You too. You had it hardest today.
+01 Nah, that was a piece of cake!
+02 You're so reliable, Kai.
+03 Now I'll show you all of the Gundam's power-up parts.
+04 All right!
+05 That's the end of it.
+06 -
+07 -
+#3001
+00 I won't let them get White Base here!
+01 Matilda, why did you join the supply corps?
+02 Let's see. In the destruction of war,
+03 it's the only place where you can build things, I suppose.
+04 Build things...
+05 War is only destruction, but I felt people can't live on that alone.
+06 Matilda, I think... I think you're a strong person.
+07 Aren't you cheeky.
+08 I'm sorry.
+09 They've entered the second watch line. They're moving fast.
+10 What about the Gundam?
+11 The G-Armor is still being checked.
+12 And Engineer Seki told me to come down and fly the G-Fighter...
+13 What? Won't Job John do? They're the pilots.
+14 They want someone with mobile suit experience.
+15 I see. Then Fraw can take your seat. White Base, prepare to launch!
+16 Engine power's not rising. Even if we take off like this...
+17 White Base, what's wrong? Why don't you take off?
+18 Main engine power isn't rising.
+19 Kaiser, check the engine.
+20 Understood.
+21 Fraw, tell my Medea to be ready to launch at any time.
+22 Yes, understood.
+23 It's great the controls are up top now, but can I manage alone?
+24 Hey, Hayato. Are you all right?
+25 You're doing it alone too, right, Kai? I can do it!
+26 -
+27 Th-This one's fast!
+28 What speed! But I've never seen it before. It's not in the Trojan Horse data, either.
+29 Not bad, you mystery fighter!
+30 Gotcha!
+31 What a klutz I am. I can't even slow the enemy down!
+#3002
+00 Even for a fighter-bomber, I don't recognize that shape.
+01 -
+02 Sayla!
+03 I'm all right!
+04 H-He dodged? My shot?
+05 White Base will survive if we hold on a little longer. I won't let them damage it here!
+06 Launch! Hurry!
+07 Y-Yes!
+08 I couldn't... do a thing...
+09 Th-They got Mash's Dom!
+10 He slipped through the Jet Stream Attack! I can't believe it!
+11 I'll have to rethink our tactics...
+12 No choice! Retreat!
+13 We should retreat now...
+14 -
+15 Sayla, in the G-Armor, it's easier to steer from there. Please! I'll man the guns!
+16 So you'll change to the Gundam?
+17 Yes!
+18 Can I manage to dock the parts?
+19 You can do it, Sayla.
+20 You always said that to me, Sayla.
+21 So you're returning the favor. I'll try, Amuro.
+22 They got Mash!
+23 Our mission is complete, so we're returning to base.
+24 Have a safe trip back.
+25 You worry too much. I'll be fine. Well, then.
+26 Goodbye, Matilda.
+27 See you.
+28 I can't go back like this! I'll at least get that transport!
+29 -
+30 Ortega! Damn you!
+31 Mash! Ortega! I'm sorry!
+#3003
+00 To General Revil, supreme commander of Operation Odessa: unless you withdraw now,
+01 we are prepared to use a hydrogen bomb. We don't want to lose either, you see.
+02 Hayato! The Guntank's no match for these guys! Pull back! Pull back!
+03 Wh-Why, you!
+04 You're mine!
+05 Where's the white one? That white one is mine!
+06 -
+07 Amuro, do you hear me? The enemy is going to use an H-bomb!
+08 An H-bomb? But that's...
+09 That's right. A weapon that must never be used.
+10 Forget the other enemies. Destroy the H-bomb missile first! Cut it with your beam saber!
+11 C-Can you do it?
+12 What? Revil's army won't stop advancing?
+13 Yes. They're breaking through our final defense line.
+14 So the Federation chose force... Then I'll give them what they want...
+15 But at this point...
+16 This is a bargain. The Federation ignored our demands.
+17 Now they will pay for it. Launch the missile!
+18 Hm, that will do. We're retreating.
+19 Yes! Understood!
+20 G-Gaia! I'll never forgive you!
+21 S-Sorry! Gaia! Mash!
+22 D-Damn! How could this happen?
+23 -
+24 Everyone, do you hear me? The enemy's using an H-bomb! Shoot it down at any cost!
+25 This battle isn't the end of the war.
+26 Think of all the mineral resources we've sent home.
+27 Zeon can fight for ten more years.
+28 Where are you going, Kai?
+29 What can I say? A stiff life like the army doesn't suit me.
+30 Kai, I can't say I like everything about you.
+31 But haven't we been comrades all this time?
+#3004
+00 I like how you put that, Amuro. Well, take care.
+01 Ah, Kai!
+02 Let him do as he likes.
+03 Bright, you don't win battles by pushing yourself too hard. That's why I'm getting off.
+04 The Zeons are pushing themselves too, you know.
+05 I'm past my limit, see?
+06 Then please take this with you, Kai. You can sell it for some money.
+07 Isn't that your tool kit?
+08 You need money wherever you go, right?
+09 Thanks. I don't like everything about you either, but... I owe you one.
+10 I'm glad if you feel that way.
+11 Thanks for everything. So long.
+12 You're leaving?
+13 Yeah. Don't get killed, okay?
+14 Maybe I'll open an electronics shop. Right, Amuro?
+15 Mister soldier!
+16 Who are you?
+17 From the look of you, they threw you off the warship?
+18 Well, something like that.
+19 You've got nowhere to stay, right? Come to my place.
+20 Are you sure? There must be a catch.
+21 No way! Two or three days is fine, that's all!
+22 My name's Miharu. I've got a little brother and sister. You don't mind, do you?
+23 Captain, news from Agent 107. She's in contact with a Trojan Horse crewman.
+24 The Trojan Horse is having trouble repairing its engines.
+25 Roger.
+26 Captain, while the Goggs attack, have 107 slip into the Trojan Horse.
+27 Sir?
+28 Have her find out where it's headed. Understood?
+29 Yes, sir. Please return to the Mad Angler, Commander. I'll see it done.
+30 Do that. I'm counting on you.
+31 The fighting's got nothing to do with me now. So why am I worried about White Base?
+#3005
+00 You weakling!
+01 She's right. Maybe I am a weakling.
+02 What a mobile suit! It doesn't even feel my Vulcans!
+03 You did it, Gundam!
+04 Hm? That's an awfully big tank!
+05 You fell for it, Gundam!
+06 Oh! Marshy's Gogg!
+07 They got Sergeant Lasa!
+08 He's such an accurate shot!
+09 So this is the Gundam? It's not as good as they say.
+10 So this is the real Gundam!
+11 Where's the Guntank? The Guntank! It's right here, so what's going on?
+12 Kai, please! We just finished fixing the shaft. Hayato's in the Guncannon...
+13 No choice, huh?
+14 You've had your way long enough!
+15 Good, that's about enough. Retreat!
+16 Withdraw already!
+17 All right, withdraw!
+18 Heh! My Gogg's just as strong!
+19 What a monster! And this is the powered-up Hammer!
+20 Hey, Amuro. They said these tools of yours aren't worth a cent.
+21 Is that so?
+22 Oh, welcome back, Kai.
+23 Hey, Sayla. I couldn't bear to watch you guys struggle. Heh heh. Right, Hayato?
+24 I'm sure that's it.
+25 Here you come, Gundam. Are you that sure of yourself underwater?
+26 Or are you mocking us?
+27 -
+28 Here it comes!
+29 107, if you can answer, use your voice. Where is the Trojan Horse going?
+30 A dock for spaceships in South America.
+31 Good. What else?
+#3006
+00 Nothing yet.
+01 Well done. Keep it up.
+02 -
+03 What were you doing?
+04 -
+05 Did you contact them?
+06 Yeah.
+07 Isn't it strange that you can contact them from here?
+08 I-I think so too. But this is how we've managed to eat.
+09 I understand that, but...
+10 I'm causing you trouble, being a spy.
+11 Yeah, well.
+12 Not the African front, then?
+13 No, they're surely headed for a dock for spaceships in South America.
+14 I'm glad they're not coming here, but the Mad Angler can't leave.
+15 I have to watch the African front too.
+16 I started out as a pilot. Won't you lend me a mobile armor?
+17 The Grabro? It's ready to go.
+18 I don't want to call it revenge...
+19 but I lost my mobile suits. Let me do it.
+20 In a mobile armor, I can catch the Trojan Horse even from here.
+21 Very well.
+22 I've got you, Trojan Horse. This is for my men.
+23 What about the Gunperry? It should have anti-sub missiles.
+24 Ah, that's right. I'll send Kai there.
+25 Kai, let me fight too. My brother and sister lived, but those kids shouldn't die for it.
+26 Hang in there! It's still burning!
+27 If it stays like this, Zeon will only go on using us.
+28 And I can't stand just watching anymore!
+29 All right, come with me! I need a bombardier! You can fire a missile, right?
+30 Yeah! Show me how!
+31 One down!
+#3007
+00 Your mistake was coming into the water against my Grabro.
+01 Even a mobile suit is a baby next to a Grabro.
+02 Push the levers one at a time. Keep calm.
+03 Okay.
+04 Kai! I pushed the lever, but it won't fire!
+05 What? Of all times... It's no good. That hit took out the circuit.
+06 If we could move the lever next to the catapult... Miharu! Where are you going?
+07 Kai! The lever's next to the catapult, right?
+08 Miharu! Come back up!
+09 This is for Marshy!
+10 This is for Sergeant Lasa!
+11 So we meet again, Gundam.
+12 Miharu is gone?
+13 Yes. It seems she went out with Kai in the Gunperry.
+14 Who is she? Do you know her?
+15 No, I don't.
+16 Me neither.
+17 -
+18 She was a stowaway.
+19 You knew?
+20 No, I saw a woman go into Kai's room, but then the enemy came...
+21 Miharu... You're gone... Miharu...
+22 Don't cry, okay? I'm glad I got to meet you.
+23 What about Jill and Milly?
+24 They'll be fine. They're my brother and sister, after all.
+25 They'll manage. The world won't always be like this, right?
+26 Right, Kai?
+27 But what about you? You're dead. When you're dead, there's nothing left...
+28 It's my fault.
+29 Well... I wanted to be with you too, Kai...
+30 You went and died on me...
+31 -
+#3008
+00 It's... Char!
+01 I'm sure of it! That's Char!
+02 You've gotten even better, Gundam!
+03 Lieutenant Woody? I'm Bright Noa, in charge of White Base.
+04 Good work. Is there a boy here called Amuro Ray?
+05 Yes, that's me...
+06 You're Amuro? The Gundam's pilot?
+07 Matilda told me about you, but you're so young...
+08 Matilda did?
+09 Um, Lieutenant Woody, can I help with anything?
+10 While you're in Jaburo, leave it to us.
+11 S-Sorry... Um, Lieutenant, were you and Lieutenant Matilda...
+12 We were going to be married once Operation Odessa was over.
+13 Married?
+14 Matilda said White Base should be in Jaburo by then,
+15 and that all of you should come to the wedding.
+16 I see... I had no idea...
+17 I'm sorry, Lieutenant Woody. If I had...
+18 If I'd used the Gundam better, Matilda wouldn't have died. I'm sorry.
+19 Don't flatter yourself, Amuro.
+20 It's not so easy that one Gundam could have saved Matilda, or win the war.
+21 But...
+22 A pilot should give his all in each battle and fight so he has no regrets. That's enough.
+23 Yes, sir.
+24 I love this White Base that Matilda worked so hard on.
+25 So I give my all to repairing it. That's our duty, yours and mine.
+26 Fraw, Mirai. Get information from HQ, quickly. We can't act without news from outside.
+27 Nothing at all is coming in from headquarters.
+28 What? Then we don't know what's going on! I'll go shout at them later!
+29 Miharu, I won't let anyone else grieve.
+30 I'll beat Zeon so there are no more kids like you! To the bitter end!
+31 I can't even avenge Miharu? Damn it!
+#3009
+00 Don't mock me!
+01 Is that... the Gundam?
+02 No, that's a GM. The Gundam's mass-production model.
+03 Damn Zeons! This is our White Base!
+04 Lieutenant Woody! Please get back!
+05 H-He's fast!
+06 Don't get in my way!
+07 Hm. Most of our attack team is gone. It's time to pull out.
+08 The main camera's hit too? Retreat!
+09 -
+10 White Base keeps its crew, and joins Tianem's fleet as the 13th Independent Unit.
+11 Now, your ranks. Bright Noa: Lieutenant.
+12 Sir.
+13 Mirai Yashima: Ensign.
+14 Sir.
+15 Sayla Mass: Sergeant.
+16 Sir.
+17 Before we knew it, they'd made us soldiers...
+18 Amuro Ray: Sergeant Major.
+19 Sir.
+20 Kai Shiden: Corporal.
+21 Sir.
+22 Hayato Kobayashi: Corporal.
+23 Sir.
+24 I haven't been given one of these since grade school. What good is it?
+25 Fraw Bow: Private First Class.
+26 Sir.
+27 And Cadet Ryu Jose, killed in action, is promoted two ranks to Lieutenant.
+28 The other fallen are also promoted two ranks. Dismissed!
+29 Two ranks... Two ranks, and that's it?
+30 -
+31 A two-rank promotion, and that's all? That's the end of it?
+#4001
+00 It's Char... No one but Char fights like this!
+01 It has something attached? Don't tell me it's the Gundam...
+02 No, if it were caught, the shock of acceleration would have knocked the pilot out.
+03 Hey, who's in charge of White Base here?
+04 I'm in charge of White Base. Bright Noa.
+05 Lieutenant Sleggar Law. Transferred here as of today.
+06 Did you hear about this, Mirai?
+07 Huh? Huh? Y-Yes, it's here.
+08 This is my lucky day.
+09 I get to serve with such a lovely lady.
+10 How do you do? I'm Mirai Yashima.
+11 Nice to meet you.
+12 -
+13 Nice to meet you, young lady.
+14 I'm Sayla Mass.
+15 Your face says you have man trouble.
+16 -
+17 Hey, where do I sleep?
+18 The enemy's here! Mobile suits too! Please launch the Guncannons as well!
+19 All right, launch the Guncannons! Lieutenant Sleggar.
+20 Yeah, what?
+21 What's your specialty?
+22 Big guns or fighters, take your pick.
+23 Could you man a main gun?
+24 On one condition. Turn White Base to face the enemy.
+25 We're coasting, so it should be possible.
+26 But then the enemy will catch up with us.
+27 Then I won't do it. I can't be sure I'll hit.
+28 Turn White Base to face the enemy!
+29 Ha ha ha! I like you, Lieutenant Bright! You're all right!
+30 I'd like to see some shooting from the main guns.
+31 Mirai, the ship's in your hands. I'm counting on you.
+#4002
+00 I don't know how powerful White Base's main guns are, but, well, just watch.
+01 How's that? That's what you get for ramming the ship I'm on!
+02 How? Is the pilot unhurt?
+03 If we fight on, Earth's gravity will pull us in. Shall we withdraw for now?
+04 Hey, Lieutenant Bright.
+05 Lieutenant, just so it's clear: you're older than I am, but I'm in command.
+06 Well, of course.
+07 That's good to hear.
+08 That's why I'm asking: turn us to the right, fast, so the main guns can be used.
+09 Not yet. Give me a little more time.
+10 Be careful. If you slow down, gravity will pull you in and you'll fall.
+11 Always fly as if you were climbing.
+12 Thank you. I'll be careful.
+13 Now, where are they? I can't sulk forever, after all.
+14 H-He's fast!
+15 Oh boy, at this rate...
+16 Get them with the rear guns!
+17 -
+18 Let 'em have it! Let 'em have it!
+19 Now this is how you put up a missile barrage!
+20 I'm not done! I won't run!
+21 -
+22 We need to regroup! All craft, withdraw!
+23 Yes! Understood!
+24 Lieutenant Sleggar, impressive. You were the only one to score a direct hit.
+25 Nah, just luck. But you guys are really something.
+26 Good work, everyone.
+27 Sorry. I talked big and then I missed.
+28 Don't worry about it, Lieutenant Sleggar. You're new to this ship.
+29 No, that won't do. I've got my pride too.
+30 I'm sorry, Lieutenant Sleggar. All I did was run away...
+31 It's fine. I don't mind.
+#4003
+00 Still, it hurts that the enemy got away.
+01 It's been a while, Commander Char. Ah, it's Captain now, isn't it?
+02 Same as ever, Dren. I'm after the Trojan Horse. Your fleet is just right to head it off.
+03 We're fated to meet, that ship and I. Understood!
+04 Do you have a moment?
+05 Sure.
+06 How can I become a good pilot, quickly?
+07 You're a good pilot already, Sayla.
+08 Don't flatter me, Amuro. I need to survive, no matter what...
+09 You're acting strange all of a sudden...
+10 I could fight Char too...
+11 You can't. Back when it was Zakus, even I could fight him. But now...
+12 Just hypothetically, Amuro. If I were like you...
+13 One o'clock, 30 degrees up: three enemy ships! Musai class!
+14 Three Musai-class ships! Prepare for battle!
+15 The Zanzibar behind, Musais ahead... We'll have to break through...
+16 All hands, battle stations!
+17 Going to battle speed one. All stations, check your defenses!
+18 ECM and radar searchers at maximum! Spread Minovsky particles at combat density!
+19 Oh boy, here we go again.
+20 Listen: don't rely on this computer. It only works in the G-Armor.
+21 So a G-Fighter is flown by hand, right?
+22 Yes.
+23 Just my style.
+24 Be careful.
+25 -
+26 Are you feeling well?
+27 I'm fine, Amuro. They're not mobile suits from the Zanzibar, right? I'll go blow off some steam.
+28 Sayla, you're acting strange.
+29 Am I? I feel better than before. I'm fine.
+30 Then be careful.
+31 Aren't you cheeky.
+#4004
+00 What a pest.
+01 Another mobile suit? No, it's too fast for that. What is this speed?
+02 Gotcha!
+03 I won't lose to some failed mobile armor!
+04 Now, time to show them I'm good as a pilot too. Here goes.
+05 Is that Sleggar? He's fast! Too fast!
+06 Yes!
+07 Oh? He's calmer than he looks. I take it all back.
+08 Th-The Dom...
+09 Th-The Gundam? It's that white one!
+10 Th-The Gundam!
+11 -
+12 -
+13 I-It has missiles, too?
+14 -
+15 To think that Dren couldn't hold out until I got there...
+16 All right, we head for Side 6.
+17 I agree, Lieutenant.
+18 But Bright, going to Side 6 won't solve anything...
+19 If we fight the Zanzibar now, we have almost no chance of winning.
+20 True. Side 6 is neutral.
+21 The Antarctic Treaty forbids combat there. We might even get White Base repaired.
+22 On the other hand, Zeon might surround us.
+23 It can't be helped. We'll deal with that when it comes.
+24 One! Next!
+25 Three!
+26 Five!
+27 Six!
+28 Right now, Zeon and the Federation are fighting just outside Side 6.
+29 This isn't a drama. This is real war.
+30 Zeon has one Chivvay-class heavy cruiser and three Musai-class light cruisers,
+31 and has deployed over ten mobile suits.
+#4005
+00 The Federation warship White Base is fighting bravely, all alone.
+01 Eight!
+02 Nine!
+03 What's going on? Amuro's instincts are razor-sharp today.
+04 I can see it! I can see them move!
+05 They got the Kwamel?
+06 Wiped out? Eighteen Rick Doms, wiped out? I can't believe it!
+07 This is ridiculous! All this trouble with one Trojan Horse...
+08 Char is watching! Ram our Chivvay into the Trojan Horse's belly!
+09 It's charging! That shows they're desperate! Where's its heart?
+10 I'm getting used to it. I can feel it.
+11 Lieutenant Bright, reporting.
+12 Good work, Bright.
+13 It's been a long time, Commander Wakkein.
+14 Don't call me Commander. When the brass gather, I'm at the bottom of the heap.
+15 Hm? Heh. You're starting to look like a proper commander. Good for you.
+16 Look at this.
+17 This is... So the target is Solomon?
+18 Yes. White Base will spearhead the attack on Solomon with us.
+19 I see. A tough mission. Can we handle it?
+20 The fact that you can think about such things
+21 shows that you've grown calmer. You'll be fine.
+22 But White Base's pilots are badly overworked. Amuro most of all...
+23 Ah, that Gundam boy. He has tremendous talent.
+24 He's different from us. I can't help feeling that.
+25 Just one Big Zam for reinforcements?
+26 Yes. They say it's all they can send for now...
+27 Damn! What is my brother thinking? We haven't got enough Rick Doms!
+28 Instead of one new model, why not send me ten Doms?
+29 A-Actually, this Big Zam is still a prototype...
+30 They're rushing development, but every front is demanding...
+31 Enough! Get out! Ugh, hurry up and assemble that Big Zam!
+#4006
+00 All ships will advance head-on. You only need to hold out for fifteen minutes.
+01 Our main force will then use an anti-fortress weapon. Attack! Public ships, launch!
+02 So this is a battlefield...
+03 First one!
+04 Woo-hoo!
+05 Kai! Don't let your guard down!
+06 Sayla! I love you!
+07 Over here! Over here! Hey!
+08 What? Impossible! They were hiding in the wreckage of Side 1?
+09 What is it?
+10 It's Tianem's main fleet!
+11 Satellite missiles!
+12 -
+13 Solar System, target: Solomon's right wing, space gate.
+14 Interceptors closing! All ships, take care!
+15 Ignore them! Focus the mirrors, quick!
+16 Guntank aboard. Damage level B. The pilot is wounded.
+17 With the Guntank out, our strength is down 11 percent.
+18 Hayato's hurt? It seems there are more wounded. Let me go help the medics.
+19 All right.
+20 -
+21 It repelled that beam!
+22 So only missiles work. At this rate, our losses will only grow.
+23 Not yet!
+24 You did it!
+25 Lieutenant. You're not hurt, are you?
+26 Ensign, what are you doing here?
+27 Thank goodness...
+28 Ensign, let's not do this. It's reckless.
+29 Well, I'm off.
+30 Lieutenant! Please don't die!
+31 Ensign Mirai, a lot can happen when you're young,
+#4007
+00 but don't take what you're feeling now too seriously.
+01 What do you mean?
+02 Oh, never mind.
+03 I'm not a man who deserves your affection, Ensign.
+04 Sleggar...
+05 To me, you're too dazzling. We're from different worlds.
+06 But...
+07 It's a cheap thing, but it was my mother's.
+08 I'd hate to lose it out in space. Keep it for me, would you?
+09 Sorry about this.
+10 Whoops!
+11 -
+12 Take care of the ring, Ensign.
+13 Sleggar's craft will be stowed on deck three.
+14 Hurry! White Base continues the attack!
+15 They're good. There's plenty of strength left inside the base.
+16 Be careful! A new model! It's huge!
+17 W-Wait! We don't know what it can do!
+18 I-It's a monster!
+19 Ha ha ha! Aren't I just great at this!
+20 I knew it wasn't just a big mobile armor!
+21 The Big Zam will charge their main fleet! First, order all posts to evacuate!
+22 Yes! But...
+23 They've torn our forces to shreds. I regret it, but we abandon Solomon.
+24 You men escape too!
+25 But, Your Excellency...
+26 Don't die for nothing. There are Doms and Zakus.
+27 If they tow you, you can get away from the battle.
+28 All right! Message to all forces! Evacuate immediately!
+29 Y-Yes!
+30 That Solomon would fall this easily...
+31 I hate fighting things like that...
+#4008
+00 Ha ha ha! Don't underestimate me!
+01 Long-range beams are nothing to this Big Zam!
+02 I'll drag as many as I can down to hell with me!
+03 It's overwhelming!
+04 Ha ha ha! Did you see that?
+05 Once the Big Zam is mass-produced, we'll crush the Federation in no time!
+06 Let's go, Amuro. If it has a magnetic field, we have to get in close with our beams!
+07 Right!
+08 If my beam fails, there's your beam rifle, and then your beam saber!
+09 That's three weapons in all, so even if I get hit...!
+10 Lieutenant Sleggar!
+11 Keep your feelings out of it. I won't let it do any more damage!
+12 It's sad, but this is war.
+13 Lieutenant Sleggar! You want to dock and charge in as the G-Armor!
+14 Look out! I'm going in!
+15 It's huge! And it's putting out a powerful magnetic field!
+16 Missiles! Intercept it with missiles!
+17 -
+18 Looks like it's up to me. I won't let it do any more damage!
+19 Here I go!
+20 -
+21 If long-range beams don't work, then close combat it is!
+22 Take this!
+23 Whoa! Wh-What's that?
+24 If beams are no good, how about this!
+25 Never! Not to the likes of you! Never!
+26 The glory of Zeon! My own pride! I'll never let you take them!
+27 I won't die alone! You're all coming with me!
+28 I won't let you!
+29 I'm done for. The rest is up to you.
+30 Ah! It repelled the beam!
+31 So only missiles work!
+#4009
+00 It repelled that beam!
+01 So only missiles work! At this rate, our losses will only grow!
+02 Ah! It repelled the beam!
+03 So only missiles work! At this rate, our losses will only grow!
+04 Beams don't work on that thing! So only missiles will do?
+05 What? A magnetic barrier!
+06 Then I'll fight it with missiles!
+07 What is that thing? If beams don't work, is it missiles or nothing?
+08 That mobile armor shrugged off our beams!
+09 All right, use the missiles and main guns!
+10 So Solomon... has fallen...
+11 -
+12 Well? Captain, take Lady Zenna to Granada in this Gwazine.
+13 I'll move to a Chivvay and watch what the Federation does next.
+14 Yes. It seems we've missed our chance for a surprise attack.
+15 True.
+16 You were only to be staff officer if Solomon had held out.
+17 I'll leave ships to gather intelligence and rescue survivors.
+18 Very well. I shall join in that mission too.
+19 A lie... You can't even tell me it's a lie, Amuro!
+21 No...
+22 -
+23 Everyone dies someday.
+24 If only the Supreme Commander had believed in Newtypes. No use saying so now.
+25 Sweep A Baoa Qu clean! There can't be many enemies left!
+26 The Zeong is finished. I have to get out...
+27 Not yet! I haven't defeated my real enemy yet!
+28 Everyone...
+29 This is Gihren at A Baoa Qu. I'll give you the Solar Ray's final target.
+#5001
+00 A red mobile suit! Is it Char?
+01 Char! Stand down! Your mission now isn't to defeat the Gundam!
+02 I can't ignore an ally in trouble.
+03 I have my own way of fighting. That's why I lured the Gundam in!
+04 Then it's all yours, Captain M'Quve.
+05 We've found a Chivvay on battle line three, but there's another in the Texas Zone.
+06 All hands, battle stations! They must be the ones who escaped from Solomon!
+07 Don't relax just because Solomon is over! Mirai, are you all right?
+08 I'm sorry to worry you. I want to work until I'm tired.
+09 Don't overdo it. If you'll have me, I can at least listen.
+10 Thank you. It helps to hear you say that.
+11 Follow the plan. I'll set up a trap near Texas.
+12 Remember: beat the Gundam and you're promoted two ranks.
+13 These pilots are experienced! But I've seen through their pattern!
+14 You... smart aleck!
+15 Drop your sword! You only know dirty tricks, and you're already overpowered!
+16 I have to beat the Gundam to put Char in his place!
+17 I told you so. What can a rusty pilot do?
+18 This could be trouble. So the Gundam's pilot is a Newtype too.
+19 Let me test him once more.
+20 There's no doubt. My aim should be perfect. For him to dodge it...
+21 Respond a little faster!
+22 Uragan!
+23 See that Lady Kycilia gets that vase! It's a fine piece!
+24 It was all a plan to lure me to this man!
+25 Now, come to me, Gundam!
+26 Is it running to Texas?
+27 Can you see it, Amuro? Is it a mobile suit?
+28 I can't tell, with the Minovsky particles and the rocks!
+29 I got it! That was easy...
+30 Bolts out! I'll hurry!
+31 Roger!
+#5002
+00 -
+01 Not yet!
+02 I got it!
+03 An enemy ship!
+04 Is my instinct that good? Or is it... that new type?
+05 This is no ordinary mobile armor! Get back!
+06 Simus Al Bakharov and Lieutenant Challia Bull, reporting.
+07 Good work. This is the Elmeth's pilot, Ensign Lalah Sune.
+08 Lalah, the pride of the Flanagan Institute?
+09 Is something wrong?
+10 No, I wondered if there was no uniform for the ensign...
+11 I've asked the supply unit...
+12 It's a problem, having her walk about the ship in such loose clothes.
+13 I see. Captain, from this girl... ah, no,
+14 from Ensign Lalah, I sense something. Yes, a kind of power.
+15 And what do you sense from me, Lieutenant Bull?
+16 Well, I like men like you, sir.
+17 If you would keep a generous heart, I believe it would be splendid for Zeon.
+18 I'll take that as good advice. It seems I've made another friend.
+19 I'm counting on you, Lieutenant Bull.
+20 If we are Newtypes...
+21 my concern is for the peace of all Newtypes.
+22 May I take that to mean "for all mankind"?
+23 Yes.
+24 Lalah, do you understand what the lieutenant is saying?
+25 Yes.
+26 Ensign Lalah seems to have a fine power.
+27 However, Lieutenant Challia Bull,
+28 the trouble is that the pilot of that mobile suit, the Gundam, seems to be a Newtype.
+29 In other words, the Federation is already using Newtypes in battle.
+30 It's quite possible.
+31 Hayato, should you be up?
+#5003
+00 Sorry to have worried you.
+01 What's all the fuss?
+02 Oh, the Gundam's controls are overheating a little. So...
+03 Why did you let the lieutenant go alone?
+04 He's too loyal. He insisted on testing the Braw Bro.
+05 Is that all?
+06 Not happy? Until the Elmeth is perfectly tuned for you, Lalah,
+07 I won't let you launch.
+08 Hayato, are you all right?
+09 I'm fine now, Sayla. I'll make up for the time I lost.
+10 But today you watch from the rear. Until you've got your feel back.
+11 It looks like three of them, but it isn't...
+12 What a mobile suit, and what a pilot! That pilot must be a true Newtype!
+13 Otherwise he couldn't dodge the Braw Bro's all-range attack!
+14 The Gundam's too slow to respond!
+15 It's overheating!
+16 Wh-What? Did it find us?
+17 -
+18 Kai!
+19 Kai!
+20 Are there two or three mobile armors?
+21 How can that be? There should be only one!
+22 Lieutenant Challia Bull, I've found the enemy. The fighting is up to you.
+23 I don't know how far I can go, but record the data!
+24 I beat it somehow, but I pushed the Gundam too hard.
+25 The Gundam's controls can't keep up with me. Another enemy like that and I'm finished!
+26 So even Challia Bull was beaten...
+27 If I launch now in the Elmeth, I can beat the Gundam!
+28 Don't take it lightly, Lalah. If the Federation is using Newtypes in battle...
+29 there may be more than the Gundam...
+30 I wonder...
+31 Never take risks in battle. The Gundam at Solomon, at least, is dangerous.
+#5004
+00 And think of Challia Bull too.
+01 An unhappy man, who knew he couldn't please both Lord Gihren and Lady Kycilia.
+02 For him, at least to have died bravely...
+03 Captain... You thought that far...
+04 Lalah... Newtypes aren't all-powerful.
+05 They may be a sad mutation of humanity, born of war.
+06 No... Don't say that...
+07 I see. This is amazing. But...
+08 Amuro, are you ready?
+09 Yes.
+10 Well, how is it?
+11 Good, but the faster it moves, the more strain on the machinery. It's a tricky balance.
+12 You'll be fine. Have confidence in that. You're a Newtype, after all, Amuro.
+13 Though as types go, you seem like an old-fashioned human...
+14 True. There's nothing advanced about you at all, Amuro.
+15 It's not much fun, hearing that said to my face.
+16 Captain Char Aznable and Ensign Lalah Sune, reporting.
+17 Captain, you will join my mobile force and take command.
+18 I don't like those clothes. Have supply send a uniform in the ensign's size.
+19 I keep asking them, but supply says wars aren't fought with clothes...
+20 Order it in my name. It's an eyesore. So, how does it perform?
+21 It sank two Salamis with its bits. The Elmeth and Lalah are a tremendous match.
+22 Oh, two ships. That is impressive.
+23 Yes. A Newtype combat unit is about to become a reality.
+24 I'd like to see it. The Elmeth at work.
+25 Doctor Mosk, that's quite something.
+26 No, it's Amuro. If he can handle it that well...
+27 Newtypes may really exist.
+28 Newtypes?
+29 Newtypes? Bright, you mean Amuro?
+30 Hm? A fleet battle?
+31 It's where we were to join up. The main force seems to have met the enemy.
+#5005
+00 We can't identify the enemy.
+01 Gundam and all units, launch at once! The enemy is big!
+02 You're in the way!
+03 The Gundam... It's nothing like the Gundam of yesterday.
+04 Captain, please move. You're in the way.
+05 You're a bad man.
+06 What?
+07 A bad man who torments Char.
+08 Who's a bad man?
+09 Captain, please bail out.
+10 I'm all right. The Gelgoog won't explode from damage like this.
+11 I'll hold on to the Elmeth. We're retreating.
+12 Yes, understood.
+13 Are you all right, Lalah?
+14 I'm fine. But I can't fight anymore.
+15 I see. Then we retreat, Lalah.
+16 Yes, Captain.
+17 I've got you, Char!
+18 -
+19 -
+20 -
+21 Damn you, Gundam!
+22 I can't take any more! I'm pulling out!
+23 The damage is severe. Let's retreat.
+24 The Elmeth! I-It fights like a veteran pilot!
+25 Is this how a woman fights in her first battle?
+26 Your power shows it. If I don't beat you, Char will die!
+27 Char? So that's...
+28 You came too late.
+29 Too late?
+30 Why? Why have you appeared only now?
+31 A Newtype... Is that different from a psychic?
+#5006
+00 Yes.
+01 But from what Amuro says, the enemy sounds just like a psychic...
+02 Can't we just think of it that way for now?
+03 If that's what we're up against, we don't stand a chance.
+04 But Newtype or not, I'm nobody special.
+05 All of us on White Base who fought through this are Newtypes.
+06 Otherwise we could never have made it.
+07 That may be true.
+08 But I do sense something special in Amuro.
+09 Yes, I won't deny that.
+10 Bright, the enemy's on the move! They're breaking through line F!
+11 All right! Everyone, launch!
+12 Kai, Hayato!
+13 Launch!
+14 What formation?
+15 I leave it to you.
+16 A Newtype...
+17 First, we charge their fleet. I mean to sink half of it.
+18 Then, with Lalah at the center, the Gundam.
+19 Yes.
+20 I'll launch in my Gelgoog too, but this time I follow your orders, Lalah.
+21 Captain...
+22 Right now, you are better than I am.
+23 Captain, from today, please wear a normal suit when you launch.
+24 Hm. If you say so, Lalah.
+25 Thank you.
+26 Whoa! Are we going to be all right? We'll still have a ship to go home to, won't we?
+27 Why, you!
+28 Damn you...!
+29 It's the Pointed Hat!
+30 Lalah!
+31 I can see it!
+#5007
+00 Lalah! Why do you fight?
+01 Because you hurt Char...
+02 What?
+03 You're a bad man who hurts Char...
+04 No... That's absurd!
+05 Why? Why is it? Why can you fight like this?
+06 When you have no one to protect... and nothing to protect...
+07 Nothing to protect?
+08 I can see it.
+09 There's no family and no home inside you...
+10 So... So what? What does that matter?
+11 Brother! Please get back!
+12 It's dangerous here! Sayla, get back!
+13 Brother, don't you... know me?
+14 Lalah... I've done something I can never undo...
+15 I've done something I can never undo...
+16 I... I killed Lalah...
+17 I can't beat the Gundam as I am now. Lalah, guide me.
+18 Damn it! Federation dogs!
+19 Impossible!
+20 Damn!
+21 Captain, please retreat. I'll cover you.
+22 I'm sorry, Lalah.
+23 Ah, I can see time.
+24 Lalah!
+25 -
+26 I can't let myself be beaten here. I'll go on ahead to A Baoa Qu.
+27 The Elmeth was destroyed?
+28 Yes. The Newtype powers of the Gundam's pilot are growing.
+29 Lady Kycilia, a special order from Supreme Commander Gihren at A Baoa Qu.
+30 The Federation's main fleet is nearing A Baoa Qu. All our ships are to clear the Solar Ray's path.
+31 The operation is at 21:05.
+#5008
+00 The Solar Ray? They'll use it in thirty minutes?
+01 The Solar Ray... That thing...
+02 He's rushing it.
+03 Gihren, what are you plotting?
+04 This is Gihren at A Baoa Qu. I'll give you the Solar Ray's final target.
+05 The main force of Revil's enemy fleet is advancing in three groups.
+06 On the Gel Dorba line, the Solar Ray can wipe out half of it.
+07 Solar Ray, stand by!
+08 Yes, sir. Solar Ray, standing by!
+09 Power generators normal. Microwave transmission good.
+10 Output: 85 million gigawatts per second.
+11 Adjusting angle: down 012, right 0032.
+12 Primary target: Gel Dorba!
+13 Char! You've found me!
+14 I can see it! I can see the enemy too!
+15 Not him!
+16 Gundam!
+17 Not yet! It's only the main camera!
+18 All the new Gelgoogs have launched, so there won't be any left for me to use.
+19 Will you try the Zeong? It's only 80 percent complete.
+20 The Zeong?
+21 From when we developed the Elmeth.
+22 A mobile suit using part of its psycommu. You should be able to handle it.
+23 Then it's something like the Braw Bro.
+24 Yes. That one hasn't launched. Show me what you can do. I'm going to Gihren.
+25 Yes, my lady. 80 percent...
+26 You're late.
+27 I'm sorry.
+28 I hear the Elmeth was sunk.
+29 So much trouble with just one Gundam.
+30 I'm using the Zeong.
+31 That unfinished thing?
+#5009
+00 We can't beat the Gundam unless we throw at it anyone who might be a Newtype.
+01 Char again... Don't be so obsessed with him...
+02 The Great Degwin! Where was it assigned? Zum City?
+03 It's gone. It went too far ahead.
+04 Oh? Didn't you obtain it from Sovereign Degwin?
+05 You try my patience, Kycilia. Do you think Father would part with the Great Degwin?
+06 I do not.
+07 Then that is how it is.
+08 The man who killed his own father...
+09 80 percent? Not at all. As it stands, the Zeong can perform at 100 percent.
+10 It seems to have no legs...
+11 Those are just decoration. The bigwigs don't understand that.
+12 I understand the controls from your briefing, but the psycommu... Can I use it?
+13 Your Newtype ability is an unknown, Captain. I can't guarantee a thing.
+14 You speak bluntly. I don't like it.
+15 Thank you. It may be small comfort, but I'm sure you'll do well, Captain.
+16 Thanks. I'll trust you.
+17 Heh heh heh. The Dolos's force looks able to hold Field N.
+18 Splendid. Father was aboard the Great Degwin.
+19 And then, with the Federation Forces... Why?
+20 It couldn't be helped. What use are peace talks at the wrong time?
+21 There was no need to kill him, Supreme Commander.
+22 Hmph. Don't joke.
+23 You are softer than I thought, brother.
+24 Isn't that Supreme Commander Gihren?
+25 Even the Supreme Commander cannot escape the crime of killing his father.
+26 Anyone who objects may take it to court after this battle!
+27 Supreme Commander Gihren has died in battle! Lady Kycilia, your orders.
+28 Thank you, Twanning. I will take command of A Baoa Qu!
+29 A big one! Is it Char?
+30 Go!
+31 Gotcha!
+#5010
+00 Next?
+01 That's the new model for you!
+02 Go down!
+03 Why do you come out here?
+04 Gotcha!
+05 He dodged it?
+06 Char!
+07 Tch!
+08 Again? But I should be a Newtype too!
+09 Blasting away from outside won't get us anywhere.
+10 I can't leave it all to you, Kai!
+11 Damn! I was going to be the first one in here!
+12 I'm the careless type. At times like this, it's just right to be a coward.
+13 Ah! Both of White Base's engines!
+14 Ah! What about the crew?
+15 They're like ants. All over the place.
+16 -
+17 You idiots! That's no way to give cover!
+18 So now it's hand to hand...
+19 The Gundam's pilot. Amuro, was it? What now?
+20 How can I beat that Newtype? Lalah, tell me. What should I do?
+21 -
+22 -
+23 -
+24 But the enemy I have to beat now isn't Char! It's in there!
+25 F-Fire! M-Mother!
+26 But why are our Gelgoogs and Doms doing so little, Twanning?
+27 It seems many of the pilots are drafted students.
+28 Students...
+29 But their training was complete.
+30 I believe you, but only results matter. They seem too fragile.
+31 I'm sorry. But their devotion to Zeon...
+#5011
+00 If only the Supreme Commander had believed in Newtypes. If only he'd been less arrogant.
+01 Sweep A Baoa Qu clean! There can't be many enemies left!
+02 The Zeong is finished. I have to get out...
+03 Not yet! I haven't defeated my real enemy yet!
+04 Where is everyone...
+05 This is Gihren at A Baoa Qu. I'll give you the Solar Ray's final target.
