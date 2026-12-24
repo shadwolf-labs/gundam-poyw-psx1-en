@@ -3,6 +3,8 @@
 An English fan translation of *Kidou Senshi Gundam: Perfect One Year War* (機動戦士ガンダム PERFECT ONE YEAR WAR, Bandai,
 1997, SLPS-00920) for the Sony PlayStation, by **shadwolf-labs**: a strategy game that covers the whole One Year War.
 
+**Also known as:** Kidou Senshi Gundam: Perfect One Year War. **Platform:** PlayStation (PS1 / PSX).
+
 **Current version: 1.0** (23 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
