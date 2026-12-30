@@ -5,6 +5,7 @@
 *.iso
 /test_*/
 /release_*/
+/Play *.bat
 # Anything extracted from the disc, and analysis output
 /work/
 /captures/

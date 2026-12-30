@@ -182,3 +182,10 @@ First survey 2026-12-22 (from the Claude app, scripts in tools/survey/).
   every change to the voice hook: pictures of subtitles do not show that a voice is silent. Our disc needs about 2.5 s more to start than the original (LATE).
 - Bug fixed in t37v: after loading a text group (VS1/VS2.BIN) the play hook did not restore a3 (0 = play, 1 = prepare), so the first clip after each group load was silent.
   The first clip after a group load starts about 1.4 s later than in the original (time to read the group).
+
+## GPU packet size (1.0.1, 2026-12-29)
+- A display-list packet may hold at most 16 words, the GPU's command buffer. While the GPU is busy (our black box) a real
+  console loses the words beyond it; PCSX-Redux and DuckStation forgive this. 1.0 packed up to 252 words (84 rectangles)
+  into one packet, so on an original PlayStation much of the text could be missing. EMIT now closes a packet after 15 words
+  (5 rectangles). That needs one more word per 5 rectangles; EMIT silently drops letters when the packet space is full, so
+  check the busiest text after any change.

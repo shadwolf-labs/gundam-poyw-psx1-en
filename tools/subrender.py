@@ -179,9 +179,9 @@ EMIT:                       # rectangle a0 = x, a1 = y, a2 = w, a3 = h, v1 = com
     addiu t6, s7, PKTEND-BASE
     sltu t6, s0, t6
     beq t6, zero, EM_R      # packet space full: drop it
-    addiu t6, zero, 252
+    addiu t6, zero, 15      # (a real GPU loses words of a packet longer than its 16-word command buffer)
     bne s2, t6, EM_1
-    lui t7, 0xfc00          # packet full (252 words): close it, start the next
+    lui t7, 0x0f00          # packet full (15 words = 5 rectangles): close it, start the next
     lui t8, 0x00ff
     ori t8, t8, 0xffff
     and t9, s0, t8
